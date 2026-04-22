@@ -45,7 +45,7 @@ torch==2.3.0+cpu ; sys_platform != "darwin"
 torch==2.3.0     ; sys_platform == "darwin"
 
 # ── Image / Raster ───────────────────────────────────────────────────────────
-Pillow==10.3.0
+Pillow==12.2.0
 rasterio==1.3.10
 matplotlib==3.9.0
 
