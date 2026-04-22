@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Pixeltable
+.pixeltable/
+media/
+
+# Data
+data/
+*.laz
+*.las
+*.ply
+*.e57
+
+# Potree output
+potree/output/
+
+# Environment
+.env
+!.env.template
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
