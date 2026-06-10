@@ -41,7 +41,7 @@ potree-convert==0.1.2          # thin Python wrapper around PotreeConverter CLI
 anthropic==0.26.1
 openai==1.30.3
 sentence-transformers==3.0.1
-torch==2.3.0+cpu ; sys_platform != "darwin"
+torch==2.12.0 ; sys_platform != "darwin"
 torch==2.3.0     ; sys_platform == "darwin"
 
 # ── Image / Raster ───────────────────────────────────────────────────────────
